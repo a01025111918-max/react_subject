@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header */
+.header {
+  background-color: #f5f5f5;
+  padding: 30px 20px;
+  text-align: center;
+  width: auto;
+}
+
+.site_logo a {
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+/* Main */
+.content {
+  padding: 20px;
+  min-height: 300px;
+  width: 1200px;
+  margin: 50px auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* 검색창 */
+.search_wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.search_wrap input {
+  padding: 6px 10px;
+  font-size: 14px;
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.search_wrap button {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: 1px solid #888;
+  border-radius: 4px;
+  background-color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.search_wrap button:hover {
+  background-color: #f0f0f0;
+}
+
+.search_wrap button.active {
+  font-weight: bold;
+  border-color: #333;
+  background-color: #eee;
+}
+
+/* Header row (컬럼 제목) */
+.title-ul {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.title-ul li {
+  flex: 1;
+  text-align: center;
+  font-weight: bold;
+  border-bottom: 2px solid #333;
+  padding: 8px 0;
+}
+
+/* 데이터 row */
+.board-list-ul {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 5px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.board-list-ul li {
+  flex: 1;
+  text-align: center;
+  padding: 8px 0;
+}
+
+/* Footer */
+.footer_wrap {
+  background-color: #f5f5f5;
+  padding: 20px;
+  margin-top: 50px;
+  text-align: center;
+}
+
+.main_footer {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.info_footer {
+  margin: 5px 0;
+}

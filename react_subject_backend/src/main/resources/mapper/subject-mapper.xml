@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+<mapper namespace="kr.co.iei.subject.medel.dao.SubjectDao">
+
+	<select id="selectSunjects"
+		resultType="kr.co.iei.subject.medel.vo.Subject">
+		SELECT
+		subject_no,
+		subject_title,
+		subject_instructor,
+		subject_category,
+		subject_level,
+		subject_count
+		FROM subject_tbl
+		<where>
+			<!-- 키워드 검색 -->
+			<if test="keyword != null and keyword.trim() != ''">
+				subject_title LIKE '%' || #{keyword} || '%'
+			</if>
+		</where>
+
+		<!-- 정렬 -->
+		<if test="order == 1">
+			ORDER BY subject_no DESC
+		</if>
+		<if test="order == 2">
+			ORDER BY subject_no ASC
+		</if>
+	</select>
+
+
+</mapper>
